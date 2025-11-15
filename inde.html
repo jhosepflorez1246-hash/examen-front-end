@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoMarket Plus - Concesionario de Lamborghini</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-black">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <i class="fas fa-car me-2"></i>
+                    AutoMarket <span class="text-warning">Plus</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#vehiculos">Lamborghinis</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#nosotros">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicios">Servicios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero-section bg-dark text-white py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Lamborghini de Ocasión</h1>
+                    <p class="lead mb-4">Descubre nuestra exclusiva selección de Lamborghini usados. Calidad, rendimiento y diseño italiano.</p>
+                    <a href="#vehiculos" class="btn btn-warning btn-lg">Ver Catálogo</a>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Lamborghini" class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="vehiculos" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Lamborghinis Disponibles</h2>
+                <p class="lead">Encuentra el Lamborghini de tus sueños</p>
+            </div>
+            <div class="row g-4">
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="card car-card h-100">
+                        <div class="car-image position-relative">
+                            <img src="img/lamborgini miura.jpg" class="card-img-top" alt="Lamborghini Miura">
+                            <div class="lamborghini-badge">LAMBORGHINI</div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Lamborghini Miura P400</h5>
+                            <div class="car-specs">
+                                <span><i class="fas fa-calendar-alt"></i> 1967</span>
+                                <span><i class="fas fa-bolt"></i> 385 CV</span>
+                            </div>
+                            <div class="car-details">
+                                <span><i class="fas fa-gas-pump"></i> Gasolina</span>
+                                <span><i class="fas fa-cogs"></i> Manual</span>
+                                <span><i class="fas fa-user"></i> 2</span>
+                            </div>
+                            <p class="card-text">El primer superdeportivo de la historia. Edición clásica 1967 restaurada. Motor V12 transversal.</p>
+                            <div class="car-price">€1,500,000</div>
+                            <button class="btn btn-outline-warning btn-sm" onclick="showVehicleDetails('Miura')">
+                                Más Información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="card car-card h-100">
+                        <div class="car-image position-relative">
+                            <img src="img/lamborgini coun.jpg" class="card-img-top" alt="Lamborghini Countach">
+                            <div class="lamborghini-badge">LAMBORGHINI</div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Lamborghini Countach</h5>
+                            <div class="car-specs">
+                                <span><i class="fas fa-calendar-alt"></i> 1988</span>
+                                <span><i class="fas fa-bolt"></i> 455 CV</span>
+                            </div>
+                            <div class="car-details">
+                                <span><i class="fas fa-gas-pump"></i> Gasolina</span>
+                                <span><i class="fas fa-cogs"></i> Manual</span>
+                                <span><i class="fas fa-user"></i> 2</span>
+                            </div>
+                            <p class="card-text">Diseño icónico con alerón. El superdeportivo que definió una era. Solo 2,000 unidades producidas.</p>
+                            <div class="car-price">€650,000</div>
+                            <button class="btn btn-outline-warning btn-sm" onclick="showVehicleDetails('Countach')">
+                                Más Información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="card car-card h-100">
+                        <div class="car-image position-relative">
+                            <img src="img/lamborghini-diablo.jpg" class="card-img-top" alt="Lamborghini Diablo">
+                            <div class="lamborghini-badge">LAMBORGHINI</div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Lamborghini Diablo VT</h5>
+                            <div class="car-specs">
+                                <span><i class="fas fa-calendar-alt"></i> 1993</span>
+                                <span><i class="fas fa-bolt"></i> 492 CV</span>
+                            </div>
+                            <div class="car-details">
+                                <span><i class="fas fa-gas-pump"></i> Gasolina</span>
+                                <span><i class="fas fa-cogs"></i> Manual</span>
+                                <span><i class="fas fa-user"></i> 2</span>
+                            </div>
+                            <p class="card-text">Primer Lamborghini con tracción total. Versión de 1993 con sólo 12,000 km. Color rojo tradicional.</p>
+                            <div class="car-price">€420,000</div>
+                            <button class="btn btn-outline-warning btn-sm" onclick="showVehicleDetails('Diablo')">
+                                Más Información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="card car-card h-100">
+                        <div class="car-image position-relative">
+                            <img src="img/lamborghini-murcielago.jpg" class="card-img-top" alt="Lamborghini Murciélago">
+                            <div class="lamborghini-badge">LAMBORGHINI</div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Lamborghini Murciélago SV</h5>
+                            <div class="car-specs">
+                                <span><i class="fas fa-calendar-alt"></i> 2009</span>
+                                <span><i class="fas fa-bolt"></i> 670 CV</span>
+                            </div>
+                            <div class="car-details">
+                                <span><i class="fas fa-gas-pump"></i> Gasolina</span>
+                                <span><i class="fas fa-cogs"></i> Automático</span>
+                                <span><i class="fas fa-user"></i> 2</span>
+                            </div>
+                            <p class="card-text">Edición SuperVeloce limitada a 350 unidades. Aerodinámica mejorada y reducción de peso.</p>
+                            <div class="car-price">€650,000</div>
+                            <button class="btn btn-outline-warning btn-sm" onclick="showVehicleDetails('Murcielago')">
+                                Más Información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="card car-card h-100">
+                        <div class="car-image position-relative">
+                            <img src="img/Lamborghini-Aventador-SVJ-7.jpg" class="card-img-top" alt="Lamborghini Aventador">
+                            <div class="lamborghini-badge">LAMBORGHINI</div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Lamborghini Aventador SV</h5>
+                            <div class="car-specs">
+                                <span><i class="fas fa-calendar-alt"></i> 2015</span>
+                                <span><i class="fas fa-bolt"></i> 750 CV</span>
+                            </div>
+                            <div class="car-details">
+                                <span><i class="fas fa-gas-pump"></i> Gasolina</span>
+                                <span><i class="fas fa-cogs"></i> Automático</span>
+                                <span><i class="fas fa-user"></i> 2</span>
+                            </div>
+                            <p class="card-text">SuperVeloce con 750 CV. Chasis de fibra de carbono. Aceleración brutal y sonido inconfundible.</p>
+                            <div class="car-price">€550,000</div>
+                            <button class="btn btn-outline-warning btn-sm" onclick="showVehicleDetails('Aventador')">
+                                Más Información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="card car-card h-100">
+                        <div class="car-image position-relative">
+                            <img src="img/lambo huracan.jpg" class="card-img-top" alt="Lamborghini Huracán">
+                            <div class="lamborghini-badge">LAMBORGHINI</div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Lamborghini Huracán</h5>
+                            <div class="car-specs">
+                                <span><i class="fas fa-calendar-alt"></i> 2017</span>
+                                <span><i class="fas fa-bolt"></i> 640 CV</span>
+                            </div>
+                            <div class="car-details">
+                                <span><i class="fas fa-gas-pump"></i> Gasolina</span>
+                                <span><i class="fas fa-cogs"></i> Automático</span>
+                                <span><i class="fas fa-user"></i> 2</span>
+                            </div>
+                            <p class="card-text">Tecnología ALA (Aerodinámica Lamborghini Attiva). Récord en Nürburgring para producción en serie.</p>
+                            <div class="car-price">€320,000</div>
+                            <button class="btn btn-outline-warning btn-sm" onclick="showVehicleDetails('Huracan')">
+                                Más Información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="card car-card h-100">
+                        <div class="car-image position-relative">
+                            <img src="img/urus.jpg" class="card-img-top" alt="Lamborghini Urus">
+                            <div class="lamborghini-badge">LAMBORGHINI</div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Lamborghini Urus</h5>
+                            <div class="car-specs">
+                                <span><i class="fas fa-calendar-alt"></i> 2021</span>
+                                <span><i class="fas fa-bolt"></i> 650 CV</span>
+                            </div>
+                            <div class="car-details">
+                                <span><i class="fas fa-gas-pump"></i> Gasolina</span>
+                                <span><i class="fas fa-cogs"></i> Automático</span>
+                                <span><i class="fas fa-user"></i> 5</span>
+                            </div>
+                            <p class="card-text">El primer SUV superdeportivo. Combina lujo, espacio y rendimiento extremo. Versión 2021 con 4,000 km.</p>
+                            <div class="car-price">€280,000</div>
+                            <button class="btn btn-outline-warning btn-sm" onclick="showVehicleDetails('Urus')">
+                                Más Información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card car-card h-100">
+                        <div class="car-image position-relative">
+                            <img src="img/lambo galllas.jpg" class="card-img-top" alt="Lamborghini Gallardo">
+                            <div class="lamborghini-badge">LAMBORGHINI</div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Lamborghini Gallardo</h5>
+                            <div class="car-specs">
+                                <span><i class="fas fa-calendar-alt"></i> 2010</span>
+                                <span><i class="fas fa-bolt"></i> 560 CV</span>
+                            </div>
+                            <div class="car-details">
+                                <span><i class="fas fa-gas-pump"></i> Gasolina</span>
+                                <span><i class="fas fa-cogs"></i> Automático</span>
+                                <span><i class="fas fa-user"></i> 2</span>
+                            </div>
+                            <p class="card-text">El más exitoso de Lamborghini. Motor V10, tracción integral y diseño agresivo. Versión 2010.</p>
+                            <div class="car-price">€180,000</div>
+                            <button class="btn btn-outline-warning btn-sm" onclick="showVehicleDetails('Gallardo')">
+                                Más Información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Sobre Nosotros</h2>
+                <p class="lead">Conoce más sobre AutoMarket Plus</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="about-icon mb-3">
+                                <i class="fas fa-bullseye fa-3x text-warning"></i>
+                            </div>
+                            <h3 class="card-title h4">Misión</h3>
+                            <p class="card-text">Ofrecer los superdeportivos más exclusivos con transparencia y confianza, brindando a nuestros clientes la mejor experiencia de compra.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="about-icon mb-3">
+                                <i class="fas fa-eye fa-3x text-warning"></i>
+                            </div>
+                            <h3 class="card-title h4">Visión</h3>
+                            <p class="card-text">Ser el concesionario de referencia para superdeportivos de lujo, reconocido por nuestra integridad y servicio excepcional.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="about-icon mb-3">
+                                <i class="fas fa-chart-line fa-3x text-warning"></i>
+                            </div>
+                            <h3 class="card-title h4">Valores</h3>
+                            <p class="card-text">Excelencia, pasión por los automóviles, servicio al cliente y transparencia. Cada Lamborghini es inspeccionado meticulosamente.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Nuestros Servicios</h2>
+                <p class="lead">Ofrecemos una amplia gama de servicios para tu comodidad</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-search fa-3x text-warning"></i>
+                            </div>
+                            <h3 class="card-title h5">Inspección de Vehículos</h3>
+                            <p class="card-text">Revisión completa de 150 puntos para garantizar la calidad y seguridad de cada Lamborghini.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-file-contract fa-3x text-warning"></i>
+                            </div>
+                            <h3 class="card-title h5">Financiación</h3>
+                            <p class="card-text">Opciones de crédito exclusivas para clientes de alta gama con tasas competitivas.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-shield-alt fa-3x text-warning"></i>
+                            </div>
+                            <h3 class="card-title h5">Garantía Extendida</h3>
+                            <p class="card-text">Protección adicional para tu Lamborghini con cobertura en motor, transmisión y más.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-sync-alt fa-3x text-warning"></i>
+                            </div>
+                            <h3 class="card-title h5">Cambio de Auto</h3>
+                            <p class="card-text">Aceptamos tu superdeportivo como parte de pago con una valoración justa y transparente.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Contacto</h2>
+                <p class="lead">¿Tienes preguntas? No dudes en contactarnos</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <h3 class="h4 mb-4">Información de Contacto</h3>
+                    <div class="contact-details">
+                        <div class="contact-item d-flex mb-3">
+                            <div class="contact-icon me-3">
+                                <i class="fas fa-map-marker-alt text-warning"></i>
+                            </div>
+                            <p>Avenida de los Automóviles, 456, 28045 Madrid</p>
+                        </div>
+                        <div class="contact-item d-flex mb-3">
+                            <div class="contact-icon me-3">
+                                <i class="fas fa-phone text-warning"></i>
+                            </div>
+                            <p>+34 91 765 43 21</p>
+                        </div>
+                        <div class="contact-item d-flex mb-3">
+                            <div class="contact-icon me-3">
+                                <i class="fas fa-envelope text-warning"></i>
+                            </div>
+                            <p>info@automarketplus.com</p>
+                        </div>
+                        <div class="contact-item d-flex mb-3">
+                            <div class="contact-icon me-3">
+                                <i class="fas fa-clock text-warning"></i>
+                            </div>
+                            <p>Lunes - Viernes: 9:00 - 20:00<br>Sábados: 10:00 - 14:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" id="name" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" id="email" placeholder="Correo electrónico" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="tel" class="form-control" id="phone" placeholder="Teléfono">
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" id="message" rows="5" placeholder="Mensaje" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-warning">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h3 class="h5">AutoMarket Plus</h3>
+                    <p>Tu concesionario de confianza para Lamborghini de ocasión. Transparencia y servicio desde 2010.</p>
+                    <div class="social-icons">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h3 class="h5">Enlaces Rápidos</h3>
+                    <ul class="list-unstyled">
+                        <li><a href="#inicio" class="text-white text-decoration-none">Inicio</a></li>
+                        <li><a href="#vehiculos" class="text-white text-decoration-none">Lamborghinis</a></li>
+                        <li><a href="#nosotros" class="text-white text-decoration-none">Nosotros</a></li>
+                        <li><a href="#servicios" class="text-white text-decoration-none">Servicios</a></li>
+                        <li><a href="#contacto" class="text-white text-decoration-none">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h3 class="h5">Servicios</h3>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Venta de Lamborghini</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Financiación</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Garantías</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Cambio de Auto</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Mantenimiento</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center pt-3 border-top border-secondary">
+                <p class="mb-0">&copy; 2023 AutoMarket Plus. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
